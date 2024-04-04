@@ -1,0 +1,1 @@
+weapon in this map is not for killing each other.
